@@ -82,7 +82,7 @@ Use the login screen to connect as any of these MySQL accounts (defined in `sql/
 
 You can also supply connection defaults via environment variables: `LIFELINK_DB_HOST`, `LIFELINK_DB_PORT`, `LIFELINK_DB_NAME`, `LIFELINK_DB_USER`, `LIFELINK_DB_PASSWORD`.
 
-## Verification Checklist (from Report Chapter 6)
+## Verification Checklist
 
 1. **Dashboard:** Confirm KPI counts match `lifelink_db` (16 donors, 3 banks, 4 hospitals, 18 donations, 4 available units, 2 pending requests, 9 expired units, 5 issued units after seed script).
 2. **Donor Validation:** Try registering a donor under 18 years old → rejected by `trg_donor_age_check`.
