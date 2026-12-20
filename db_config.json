@@ -1,0 +1,6 @@
+{
+  "host": "localhost",
+  "port": 3306,
+  "database": "lifelink_db",
+  "user": "ll_admin"
+}
